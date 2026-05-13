@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "610221404050",
+    "project_id": "gramaurja-ca39f",
+    "storage_bucket": "gramaurja-ca39f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610221404050:android:4acd9548fbf155e3731b4b",
+        "android_client_info": {
+          "package_name": "com.example.gramaurja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4j_qILph-T5D46JgcM4GGOMyUErWMHl4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
